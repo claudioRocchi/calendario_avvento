@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#7b1e2b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Per Roberta ❤️</title>
+
+
+<style>
+:root{--wine:#7b2638;--wine-dark:#4e1825;--gold:#c7a35a;--cream:#f7f0e5;--paper:#fffaf2;--ink:#35252a;--muted:#806d6d}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:Georgia,"Times New Roman",serif;color:var(--ink);background:radial-gradient(circle at 20% 10%,#eadbbd55,transparent 28%),radial-gradient(circle at 80% 0%,#7b26381c,transparent 30%),linear-gradient(135deg,#f3eadc,#fbf7ef 48%,#efe2d3)}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.14;background-image:radial-gradient(#46282e55 .5px,transparent .5px);background-size:5px 5px}
+.app{width:min(720px,100%);margin:auto;padding:16px 14px 36px}.topbar{display:flex;justify-content:space-between;margin-bottom:8px}.brand,.counter,.kicker,.day-label{font-size:11px;letter-spacing:.22em;text-transform:uppercase}.brand{color:var(--wine);font-weight:bold}.counter{color:var(--muted)}
+.hero{text-align:center;padding:8px 10px 20px}.kicker{color:var(--gold);font-weight:bold}h1{font-size:clamp(34px,10vw,54px);line-height:.95;margin:8px 0;color:var(--wine-dark);font-weight:500}.subtitle{margin:0;color:var(--muted);font-size:15px;font-style:italic}
+.calendar{position:relative;background:#fffaf2bf;border:1px solid #7b263826;border-radius:28px;padding:22px 18px 24px;box-shadow:0 18px 50px #3a191f2e;backdrop-filter:blur(8px)}.calendar:before{content:"";position:absolute;inset:9px;border:1px solid #c7a35a4d;border-radius:22px;pointer-events:none}
+.ribbon{position:absolute;top:-7px;left:50%;transform:translateX(-50%);width:74px;height:14px;background:var(--wine);border-radius:4px;box-shadow:0 3px 8px #0002}
+.ribbon:before,.ribbon:after{content:"";position:absolute;top:-5px;width:25px;height:21px;border:3px solid var(--gold);border-radius:50%;background:var(--wine)}.ribbon:before{right:47px;transform:rotate(-25deg)}.ribbon:after{left:47px;transform:rotate(25deg)}
+.gift-wrap{display:flex;justify-content:center;align-items:center;min-height:255px;padding:28px 0 12px}.gift{width:min(240px,66vw);aspect-ratio:1;position:relative;cursor:pointer;filter:drop-shadow(0 22px 24px #431e2438);transition:.35s}.gift:hover{transform:translateY(-5px) rotate(-1deg)}
+.gift .lid{position:absolute;left:3%;top:19%;width:94%;height:25%;background:linear-gradient(#9b354b,#722137);border-radius:10px 10px 6px 6px;z-index:3}.gift .box{position:absolute;left:9%;top:40%;width:82%;height:48%;background:linear-gradient(135deg,#8f3046,#641c30);border-radius:5px 5px 13px 13px;z-index:1}.gift .band{position:absolute;background:linear-gradient(90deg,#d8bb73,#b89042,#e1c983);z-index:4}.gift .band.v{left:43%;top:16%;width:14%;height:76%}.gift .band.h{left:5%;top:50%;width:90%;height:13%}.gift .bow{position:absolute;top:7%;left:50%;width:54px;height:54px;transform:translateX(-50%);z-index:5}.gift .bow:before,.gift .bow:after{content:"";position:absolute;top:8px;width:38px;height:31px;border:5px solid var(--gold);background:var(--wine);border-radius:65% 35%}.gift .bow:before{right:26px;transform:rotate(-22deg)}.gift .bow:after{left:26px;transform:scaleX(-1) rotate(-22deg)}.gift .knot{position:absolute;left:50%;top:18px;width:20px;height:20px;transform:translateX(-50%);border-radius:50%;background:var(--gold);z-index:6}.tap{position:absolute;bottom:2px;left:50%;transform:translateX(-50%);font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--wine);font-weight:bold;white-space:nowrap}
+.sparkles{position:absolute;inset:0;pointer-events:none}.sparkles span{position:absolute;color:var(--gold);font-size:18px;animation:twinkle 2.4s infinite}.sparkles span:nth-child(1){left:14%;top:15%}.sparkles span:nth-child(2){right:12%;top:30%;animation-delay:.7s}.sparkles span:nth-child(3){left:20%;bottom:25%;animation-delay:1.2s}.sparkles span:nth-child(4){right:22%;bottom:17%;animation-delay:1.8s}@keyframes twinkle{0%,100%{opacity:.25;transform:scale(.7)}50%{opacity:1;transform:scale(1.15)}}
+.content{display:none;animation:reveal .7s ease}.content.show{display:block}@keyframes reveal{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.day-label{text-align:center;color:var(--gold);font-weight:bold}.content h2{text-align:center;color:var(--wine-dark);font-size:30px;font-weight:500;margin:8px 0 5px}.message{text-align:center;max-width:560px;margin:0 auto 18px;font-size:16px;line-height:1.65;color:#4b373b}
+.card{background:var(--paper);border:1px solid #7b263824;border-radius:20px;padding:15px;box-shadow:0 10px 30px #3a191f1a;margin:14px 0}.media{width:100%;border-radius:14px;display:block;max-height:430px;object-fit:cover}.media.placeholder{min-height:220px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#eee1d4,#f8f2e9);color:var(--muted);font-size:13px;font-style:italic}
+.song{display:flex;align-items:center;gap:14px;padding:14px 15px;border-radius:16px;background:linear-gradient(135deg,#6e2034,#8f3449);color:#fffaf2;text-decoration:none;box-shadow:0 10px 22px #4e182537}.song-icon{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#ffffff1f;border:1px solid #ffffff40;font-size:18px}.song small{display:block;opacity:.72;font-size:10px;letter-spacing:.12em;text-transform:uppercase}.song strong{font-size:16px}
+.nav{display:flex;gap:10px;margin-top:18px}.nav button{flex:1;border:1px solid #7b263830;background:#fffaf2cc;color:var(--wine);border-radius:14px;padding:12px;font-family:inherit;font-weight:bold}.nav button:disabled{opacity:.35}.progress{display:grid;grid-template-columns:repeat(12,1fr);gap:5px;margin:18px 4px 2px}.dot{height:5px;border-radius:99px;background:#7b26381f}.dot.done{background:var(--gold)}.dot.current{background:var(--wine)}.footer{text-align:center;margin-top:18px;font-size:10px;color:var(--muted);letter-spacing:.08em}
+@media(max-width:480px){.app{padding:13px 12px 30px}.calendar{padding:18px 14px 20px;border-radius:24px}.gift-wrap{min-height:240px}.content h2{font-size:28px}.message{font-size:15px}}
+</style>
+</head>
+<body>
+<div class="app">
+<div class="topbar"><div class="brand">Per Roberta</div><div class="counter">24 piccoli regali</div></div>
+<header class="hero"><div class="kicker">Dicembre 2026</div><h1>Il nostro<br>calendario</h1><p class="subtitle">un giorno alla volta, fino a Natale</p></header>
+<main class="calendar">
+<div class="ribbon"></div>
+<section id="giftSection"><div class="gift-wrap">
+<div class="gift" id="gift" role="button" tabindex="0" aria-label="Apri il regalo">
+<div class="sparkles"><span>✦</span><span>✧</span><span>✦</span><span>✧</span></div>
+<div class="bow"></div><div class="lid"></div><div class="box"></div><div class="band v"></div><div class="band h"></div><div class="knot"></div><div class="tap">tocca per aprire</div>
+</div></div></section>
+<section class="content" id="content">
+<div class="day-label" id="dayLabel">1 dicembre</div>
+<h2 id="dayTitle">Una sorpresa al giorno</h2>
+<p class="message" id="message"></p>
+<div class="card" id="mediaCard" style="display:none"><div id="media"></div></div>
+<a class="song" id="song" href="#" target="_blank" rel="noopener" style="display:none"><div class="song-icon">♫</div><div><small>ascolta</small><strong id="songTitle"></strong></div></a>
+<div class="nav"><button id="prevBtn" type="button">← Giorno precedente</button><button id="nextBtn" type="button">Giorno successivo →</button></div>
+</section>
+<div class="progress" id="progress"></div>
+</main>
+<div class="footer">fatto con amore · 1—24 dicembre</div>
+</div>
+<script>
+/*
+  CALENDARIO ROBERTA
+  - Il giorno viene scelto automaticamente dalla data del telefono.
+  - Per provare un giorno specifico prima di pubblicarlo:
+    aggiungi ?preview=7 all'URL.
+  - Per aggiungere foto: metti il file nella cartella images/
+    e usa image: "images/nomefile.jpg"
+  - Per aggiungere video: metti il file nella cartella videos/
+    e usa video: "videos/nomefile.mp4"
+*/
+const days = {
+1:{date:"1 DICEMBRE",message:`Si parte.<br><br>Da oggi, per 24 giorni, una piccola sorpresa al giorno.<br><br>E visto che di viaggi insieme ne abbiamo già fatti parecchi… direi che è arrivato il momento di iniziarne uno nuovo. ❤️`,song:"Buon viaggio",artist:"Cesare Cremonini",url:"https://www.youtube.com/results?search_query=Cesare+Cremonini+Buon+viaggio"},
+2:{date:"2 DICEMBRE",message:`Oggi niente canzone.<br><br>Solo un ricordo che mi piace particolarmente. ❤️<br><br>E pensare a quante foto abbiamo ancora da fare...`,image:"images/day02.jpg"},
+3:{date:"3 DICEMBRE",message:`New York.<br><br>Una città che abbiamo già visto insieme, ma che secondo me non abbiamo ancora finito di vivere.<br><br>Prima o poi ci torniamo. E la prossima volta saremo in tre. ❤️`,song:"Empire State of Mind",artist:"Alicia Keys & Jay-Z",url:"https://www.youtube.com/results?search_query=Alicia+Keys+Jay-Z+Empire+State+of+Mind"},
+4:{date:"4 DICEMBRE",message:`Oggi niente romanticismo.<br><br>Solo una canzone da mettere a volume alto e cantare come se nessuno ci sentisse. 😂`,song:"Dog Days Are Over",artist:"Florence + The Machine",url:"https://www.youtube.com/results?search_query=Florence+The+Machine+Dog+Days+Are+Over"},
+5:{date:"5 DICEMBRE",message:`Ci sono posti bellissimi.<br><br>E poi ci sono posti che diventano belli perché li hai vissuti con qualcuno.<br><br>New York per me è uno di quelli. ❤️`,image:"images/day05.jpg"},
+6:{date:"6 DICEMBRE",message:`Oggi la canzone è per te.<br><br>Perché ci sono persone che entrano nella tua vita e, senza quasi accorgertene, diventano casa. ❤️`,song:"Come saprei",artist:"Giorgia",url:"https://www.youtube.com/results?search_query=Giorgia+Come+saprei"},
+7:{date:"7 DICEMBRE",message:`Oggi niente canzone.<br><br>Ho pensato che per una volta fosse meglio farmi vedere e sentire direttamente. ❤️<br><br>Apri il video.`,video:"videos/day07.mp4"},
+8:{date:"8 DICEMBRE",message:`Un posto dove non siamo ancora stati insieme.<br><br>Londra ci aspetta.<br><br>E direi che abbiamo già una buona lista di posti da vedere. ✈️`,song:"London Calling",artist:"The Clash",url:"https://www.youtube.com/results?search_query=The+Clash+London+Calling"},
+9:{date:"9 DICEMBRE",message:`Ci sono cose che non hanno bisogno di essere spiegate.<br><br>Questa è una di quelle. ❤️`,song:"Senza fine",artist:"Gino Paoli / Ornella Vanoni",url:"https://www.youtube.com/results?search_query=Senza+fine+Ornella+Vanoni"},
+10:{date:"10 DICEMBRE",message:`Per ricordarti che, oltre ad amarci tantissimo, siamo anche due cretini.<br><br>E forse è proprio questo uno dei motivi per cui funzioniamo così bene. 😂❤️`,image:"images/day10.jpg"},
+11:{date:"11 DICEMBRE",message:`Una delle tue.<br><br>Perché questo calendario doveva parlare anche un po' di te, non solo di noi. ❤️`,song:"La solitudine",artist:"Laura Pausini",url:"https://www.youtube.com/results?search_query=Laura+Pausini+La+solitudine"},
+12:{date:"12 DICEMBRE",message:`Ci sono cose che non possiamo sapere ancora.<br><br>Come sarà, cosa ci aspetta, quante cose cambieranno.<br><br>Ma una cosa la so: voglio scoprirle insieme a te. ❤️`,song:"A modo tuo",artist:"Elisa",url:"https://www.youtube.com/results?search_query=Elisa+A+modo+tuo"},
+13:{date:"13 DICEMBRE",message:`Questo posto lo conosciamo già.<br><br>Ma secondo me ci manca ancora una versione.<br><br>Quella in tre. ❤️<br><br>Un giorno ci torniamo.`,video:"videos/day13.mp4"},
+14:{date:"14 DICEMBRE",message:`Perché in questo calendario non poteva mancare una canzone da ballare.<br><br>E perché tu, quando parte la musica, sei ufficialmente ingestibile. 😂❤️`,song:"Bagno a mezzanotte",artist:"Elodie",url:"https://www.youtube.com/results?search_query=Elodie+Bagno+a+mezzanotte"},
+15:{date:"15 DICEMBRE",message:`Oggi ho deciso di rischiare il divorzio.<br><br>Buona visione. 😂❤️`,image:"images/day15.jpg"},
+16:{date:"16 DICEMBRE",message:`Due vite che si sono incontrate.<br><br>E che adesso stanno per diventare qualcosa di ancora più grande. ❤️`,song:"Due vite",artist:"Marco Mengoni",url:"https://www.youtube.com/results?search_query=Marco+Mengoni+Due+vite"},
+17:{date:"17 DICEMBRE",message:`Per ora la vediamo così.<br><br>Prima o poi la vedremo dal vivo.<br><br>E conoscendoci, probabilmente arriveremo già con una lista infinita di cose da fare. 😂✈️`,video:"videos/day17.mp4"},
+18:{date:"18 DICEMBRE",message:`Questa non è per te.<br><br>O meglio, non solo per te.<br><br>È per qualcuno che ancora non conosciamo, ma che già ci ha cambiato la vita. ❤️`,song:"Per te",artist:"Jovanotti",url:"https://www.youtube.com/results?search_query=Jovanotti+Per+te"},
+19:{date:"19 DICEMBRE",message:`Una canzone di tanti anni fa.<br><br>Ma alcune parole sembrano scritte per questo momento della nostra vita.<br><br>Tra poco cominceremo a scoprire cosa significa davvero essere una famiglia. ❤️`,song:"Avrai",artist:"Claudio Baglioni",url:"https://www.youtube.com/results?search_query=Claudio+Baglioni+Avrai"},
+20:{date:"20 DICEMBRE",message:`Prima eravamo in due.<br><br>Poi abbiamo iniziato a immaginare di essere in tre.<br><br>E adesso dobbiamo solo scegliere quale sarà il prossimo posto da conquistare insieme. ✈️❤️`,image:"images/day20.jpg"},
+21:{date:"21 DICEMBRE",message:`Per tutte le cose che fai.<br><br>Per quelle che dici.<br><br>E soprattutto per quelle che fai senza che nessuno te lo chieda. ❤️`,song:"Quello che le donne non dicono",artist:"Fiorella Mannoia",url:"https://www.youtube.com/results?search_query=Fiorella+Mannoia+Quello+che+le+donne+non+dicono"},
+22:{date:"22 DICEMBRE",message:`Non so quale sarà il prossimo.<br><br>Non so quando.<br><br>Ma so già con chi voglio partire.<br><br>E ormai abbiamo anche un passeggero in più. ❤️✈️`,video:"videos/day22.mp4"},
+23:{date:"23 DICEMBRE",message:`Domani è Natale.<br><br>E quest'anno mi sembra tutto un po' più speciale.<br><br>Forse perché, per la prima volta, stiamo aspettando qualcuno che ancora non è qui con noi. ❤️`,song:"Meraviglioso",artist:"Domenico Modugno",url:"https://www.youtube.com/results?search_query=Domenico+Modugno+Meraviglioso"},
+24:{date:"24 DICEMBRE",message:`Siamo partiti da due persone.<br><br>Abbiamo costruito una vita, viaggiato, riso, litigato, fatto pace, imparato a conoscerci sempre un po' di più.<br><br>E adesso siamo qui.<br><br>Con un nuovo viaggio davanti a noi, probabilmente il più bello e sicuramente quello che non avremmo mai potuto immaginare fino in fondo.<br><br>Buon Natale amore.<br><br>Il prossimo capitolo lo scriviamo in tre. ❤️`,image:"images/day24.jpg",song:"La cura",artist:"Franco Battiato",url:"https://www.youtube.com/results?search_query=Franco+Battiato+La+cura"}
+};
+
+const params=new URLSearchParams(location.search);
+const preview=Number(params.get("preview"));
+const real=new Date();
+const realDay=(real.getMonth()===11 && real.getDate()>=1 && real.getDate()<=24)?real.getDate():1;
+const current=(preview>=1&&preview<=24)?preview:realDay;
+const data=days[current];
+
+document.getElementById("dateLabel").textContent=data.date;
+document.getElementById("message").innerHTML=data.message;
+
+const media=document.getElementById("media");
+if(data.image){
+ const img=document.createElement("img");img.className="media";img.src=data.image;img.alt="Ricordo";img.onerror=()=>media.innerHTML="";
+ media.appendChild(img);
+}
+if(data.video){
+ const v=document.createElement("video");v.className="media";v.controls=true;v.playsInline=true;v.preload="metadata";v.src=data.video;
+ v.onerror=()=>{media.innerHTML='<div class="note">Inserisci il video indicato nella cartella videos.</div>'};
+ media.appendChild(v);
+}
+if(data.song){
+ const song=document.getElementById("song");song.href=data.url;
+ document.getElementById("songInfo").textContent=`${data.song} — ${data.artist}`;
+}else document.getElementById("song").style.display="none";
+
+const progress=document.getElementById("progress");
+for(let i=1;i<=24;i++){
+ const dot=document.createElement("span");
+ dot.className="dot "+(i<current?"done ":"")+(i===current?"today":"");
+ progress.appendChild(dot);
+}
+
+const gift=document.getElementById("gift");
+const giftWrap=document.getElementById("giftWrap");
+const content=document.getElementById("content");
+const locked=document.getElementById("locked");
+
+function openGift(){
+ if(gift.classList.contains("opening"))return;
+ gift.classList.add("opening");
+ setTimeout(()=>{giftWrap.classList.add("hidden");content.classList.remove("hidden")},650);
+}
+gift.addEventListener("click",openGift);
+gift.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" ")openGift()});
+
+if(preview){
+ document.getElementById("dateLabel").textContent += " · ANTEPRIMA";
+}
+</script>
+</body>
+</html>
