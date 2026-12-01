@@ -165,12 +165,7 @@ h1{
     }
 }
 
-</style>
-</head>
-
-<body>
-
-      #loginScreen{
+    #loginScreen{
     position:fixed;
     inset:0;
 
@@ -268,6 +263,38 @@ h1{
     font-weight:bold;
 }
 
+
+</style>
+</head>
+
+<body>
+
+<div id="loginScreen">
+
+    <div class="login-card">
+
+        <div class="tree">🎄</div>
+
+        <h1>Calendario dell'Avvento</h1>
+
+        <p>
+            Questo calendario è riservato a una persona speciale ❤️
+        </p>
+
+        <input
+            id="passwordInput"
+            type="password"
+            placeholder="Inserisci la password">
+
+        <button onclick="checkPassword()">
+            Apri il Calendario
+        </button>
+
+        <div id="loginError"></div>
+
+    </div>
+
+</div>    
 
 <canvas id="snow"></canvas>
 
