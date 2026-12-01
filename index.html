@@ -262,7 +262,39 @@ h1{
 
     font-weight:bold;
 }
+.password-container{
+    position:relative;
+    margin-top:15px;
+}
 
+.password-container input{
+    width:100%;
+    padding:12px 50px 12px 12px;
+    border:1px solid #ccc;
+    border-radius:10px;
+    font-size:16px;
+}
+
+.toggle-password{
+
+    position:absolute;
+    right:8px;
+    top:50%;
+
+    transform:translateY(-50%);
+
+    border:none;
+    background:transparent;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+    width:auto !important;
+    margin-top:0 !important;
+    padding:4px !important;
+}
+    
 
 </style>
 </head>
@@ -281,10 +313,27 @@ h1{
             Questo calendario è riservato a una persona speciale ❤️
         </p>
 
-        <input
-            id="passwordInput"
-            type="password"
-            placeholder="Inserisci la password">
+       <div class="password-container">
+
+            <input
+                type="password"
+                id="passwordInput"
+                placeholder="Password">
+        
+            <button
+                type="button"
+                id="togglePassword"
+                class="toggle-password">
+                👁️
+            </button>
+
+       </div>
+
+<button id="loginBtn">
+    Entra
+</button>
+
+<div id="loginError"></div>
 
         <button onclick="checkPassword()">
             Apri il Calendario
@@ -750,6 +799,30 @@ if(
     ).style.display =
     "none";
 }
+
+    document
+.getElementById("togglePassword")
+.addEventListener(
+    "click",
+    function()
+    {
+        const input =
+        document.getElementById(
+            "passwordInput"
+        );
+
+        if(input.type === "password")
+        {
+            input.type = "text";
+            this.innerHTML = "🎄";
+        }
+        else
+        {
+            input.type = "password";
+            this.innerHTML = "🔒";
+        }
+    }
+);
     
 </script>
 
