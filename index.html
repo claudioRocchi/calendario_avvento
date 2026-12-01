@@ -213,7 +213,8 @@ const days = {
 1:{
     date:"1 Dicembre",
     title:"La prima sorpresa ❤️",
-    message:"Benvenuta nel nostro calendario dell'avvento. Ogni giorno troverai una piccola sorpresa pensata per te.",
+    message:`Benvenuta nel nostro calendario dell'avvento. Da oggi, per 24 giorni, una piccola sorpresa al giorno.
+        E visto che di viaggi insieme ne abbiamo già fatti parecchi... direi che è arrivato il momento di iniziarne uno nuovo ❤️`,
 
     image:"images/day1.jpg",
 
@@ -370,8 +371,8 @@ function typeWriter(
     const timer =
     setInterval(()=>{
 
-        element.innerHTML +=
-        text.charAt(i);
+element.innerHTML += text.charAt(i);
+element.style.whiteSpace = "pre-line";
 
         i++;
 
