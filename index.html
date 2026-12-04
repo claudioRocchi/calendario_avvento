@@ -429,8 +429,10 @@ image:"images/day2.jpg",
              Ti ricordi quanto di siamo diveriti?
              Una città bellissima, soprattutto perché l'ho vissuta con te, 
              e nella quale tornerei volentieri in tre ❤️`,
-    image:"images/day5_1.jpg",
-    image:"images/day5_2.jpg",
+    images:[
+        "images/day5_1.jpg",
+        "images/day5_2.jpg"
+    ],
 },
 
 };
@@ -652,15 +654,28 @@ function openDay(
     );
 
     media.innerHTML = "";
+    
+    // Immagini: supporta sia una singola immagine (image)
+    // sia una o più immagini (images: [...]).
+    const imageList = Array.isArray(data.images)
+        ? data.images
+        : (data.image ? [data.image] : []);
 
-    if(data.image)
+    if(imageList.length)
     {
-        media.innerHTML += `
-        <img
-        class="media"
-        src="${data.image}"
-        alt="">
-        `;
+        const gallery = document.createElement("div");
+        gallery.className = "media-gallery";
+
+        imageList.forEach((src, index) => {
+            const img = document.createElement("img");
+            img.className = "media";
+            img.src = src;
+            img.alt = "Foto " + (index + 1);
+            img.loading = "lazy";
+            gallery.appendChild(img);
+        });
+
+        media.appendChild(gallery);
     }
 
     if(data.spotify)
